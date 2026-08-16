@@ -8,3 +8,7 @@ __pycache__/
 
 # Ignore Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# makemore_mlp.py: downloaded dataset and generated plots
+names.txt
+makemore_out/
